@@ -1,15 +1,15 @@
 {
-  "versionCode": 126,
-  "versionName": "1.2.6",
+  "versionCode": 136,
+  "versionName": "1.3.6",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "changelog": "相比正式版 v1.1.0 主要更新：\n1. 新增「同心眼底垫片」：支持自定义眼底直径 (mm)、底色、边缘柔和立体阴影与眼柄中心定位圈，支持全局统调及素材组/单颗独立覆盖，打印与展示色卡同步生效；\n2. 新增多图层 PSD 与真 CMYK/8 导出：选择 CMYK 导出 PSD 真正写入四色印刷通道（300% 总墨量限制）；开启眼底后自动拆分为「眼底垫片层 + 眼柄图案层 + 裁切与标号辅助层」独立图层；\n3. 升级素材分组管理与 1:1 原尺寸导入：支持按导入批次分组折叠/展开、一键开启或关闭单组/单颗素材、按原图物理 DPI 1:1 无损导入；\n4. 优化工作台与多色排版体验：新增四套可切换界面风格与自定义配色盘，支持拖拽调整左右及上下各面板尺寸并自适应字号；新增贴边匀布/贴齐左上/紧凑居中与安全间距开关，修复多色铺满时纵向行距响应问题；\n5. 支持 GitHub Releases 直连下载更新（备用天翼云盘链接：https://cloud.189.cn/web/share?code=NRfquinUjm6r，提取码：9tv6）。",
+  "changelog": "相比正式版 v1.2.6 主要更新：\n1. 新增「眼珠库」与分组增强：导入一次永久保存，支持随时一键二次导入、分组直接改名、批量全选删除与自然序号排序；同步优化 Antigravity 界面清爽度；\n2. 新增「快速批排」多尺寸一键出图：内置 13/12/10/7+8/4+5 常用套组与多套自定义方案，支持同页拼版上下/左右分排，以及「组间整体权重 + 整批/单条颜色权重」双层比例调控；\n3. 新增「留空区域尺寸标号」：支持 6 种留白方位自动腾出干净留白带防遮挡，同页多尺寸（如 9+8）自动标出对应数字，支持预览画布左键拖拽微调、自定义前后缀/样式，并同步生效于 PNG/PSD/PDF 与快速批排；\n4. 新增上下/左右分区分排、同色款式（爱心/无爱心）自动绑定同组排列与单色权重增减；修复多图层 PSD 隐藏草稿重影导致的导入异常与多组排版饥饿；\n5. 升级真 CMYK 原色保真引擎：基于源 PSD 内嵌 ICC（B2A1/A2B1 + 黑点补偿）精准分色并原样写回 ICC，彻底修复紫色等高饱和色导出发灰问题；\n6. 新增自定义导出目录、智能命名模板（如 名称-尺寸-后缀）、命名预设保存及静默直存导出选项；支持 GitHub Releases 直连下载更新（备用天翼云盘链接：https://cloud.189.cn/web/share?code=NRfquinUjm6r，提取码：9tv6）。",
   "apkUrl": "",
-  "windowsInstallerUrl": "https://github.com/SuRanHF/lumiiris-desktop-releases/releases/download/v1.2.6/LumiIrisStudio-v1.2.6-win-x64.exe",
+  "windowsInstallerUrl": "https://github.com/SuRanHF/lumiiris-desktop-releases/releases/download/v1.3.6/LumiIrisStudio-v1.3.6-win-x64.exe",
   "externalPageUrl": "https://cloud.189.cn/web/share?code=NRfquinUjm6r",
   "accessCode": "9tv6",
   "macDmgUrl": "",
-  "sha256": "e03e6f66fe5f15ca798d21636f40d610ec3262c4d1735f5c9f692af05c8e6060",
-  "fileSizeBytes": 57469307,
-  "publishedAt": "2026-12-03T23:55:00+08:00"
+  "sha256": "fa6860ac7e4713c8229a10ddce33cf1db6e0408bcca2fb16994b0931cd6b5b39",
+  "fileSizeBytes": 57569587,
+  "publishedAt": "2026-12-14T12:20:00+08:00"
 }

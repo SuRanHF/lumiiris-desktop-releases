@@ -1,6 +1,14 @@
 {
   "notices": [
     {
+      "id": "desktop_release_136_banner",
+      "title": "v1.3.6 正式版更新",
+      "body": "新增眼珠库、快速批排与双层权重、上下/左右分排、可拖拽留空尺寸标号，并修复 CMYK 紫色发灰，点设置一键升级",
+      "priority": "NORMAL",
+      "showAsModalOnStartup": false,
+      "publishedAt": "2026-12-14T12:20:00+08:00"
+    },
+    {
       "id": "desktop_release_126_banner",
       "title": "v1.2.6 正式版更新",
       "body": "对比 v1.1.0 新增自定义同心眼底、真 CMYK/8 分层 PSD、分组开关、1:1 原尺寸导入与可拖拽多主题面板，点设置可一键升级",
